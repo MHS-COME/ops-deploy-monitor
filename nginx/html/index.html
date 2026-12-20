@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>Ops Demo Platform</title>
+  <style>
+    body { font-family: sans-serif; max-width: 720px; margin: 60px auto; padding: 0 20px; }
+    h1 { color: #2563eb; }
+    code { background: #f1f5f9; padding: 2px 6px; border-radius: 4px; }
+    li { margin: 8px 0; }
+  </style>
+</head>
+<body>
+  <h1>Ops Demo Platform</h1>
+  <p>A Docker Compose based service deployment and monitoring stack.</p>
+  <h3>Quick links</h3>
+  <ul>
+    <li>API health check: <a href="/health">/health</a></li>
+    <li>Users API: <a href="/api/users">/api/users</a></li>
+    <li>Prometheus: <a href="http://localhost:9090">http://localhost:9090</a></li>
+    <li>Grafana: <a href="http://localhost:3000">http://localhost:3000</a> (admin / admin123)</li>
+  </ul>
+  <h3>Test the API</h3>
+  <p><code>curl -X POST http://localhost:8080/api/users -H "Content-Type: application/json" -d '{"name":"test"}'</code></p>
+</body>
+</html>
